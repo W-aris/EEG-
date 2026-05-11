@@ -1,0 +1,352 @@
+# 🧠 EEG Disorder Prediction - Git Ignore File
+
+# ===========================
+# Python Files
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===========================
+# Virtual Environments
+# ===========================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.env
+.envrc
+
+# ===========================
+# Jupyter Notebook Files
+# ===========================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+.jupyter/
+*.nbconvert.py
+
+# ===========================
+# Data Files (Keep some, ignore others)
+# ===========================
+# Keep final processed datasets
+!EEG_Augmentation_Results/eeg_disorders_augmented_final.csv
+!EEG_Augmentation_Results/model_performance_summary.csv
+
+# Ignore temporary/intermediate data files
+data/raw/
+data/temp/
+data/backup/
+*.tmp
+*.temp
+*_temp.csv
+*_backup.csv
+*_old.csv
+intermediate_*.csv
+temp_*.csv
+
+# Large datasets (comment out if you want to track them)
+# *.csv
+# *.xlsx
+# *.json
+# *.parquet
+
+# ===========================
+# Machine Learning Models
+# ===========================
+# Keep the main trained model
+!EEG_Augmentation_Results/best_model_XGBoost.pkl
+
+# Ignore temporary/experimental models
+models/temp/
+models/experiments/
+*_temp.pkl
+*_backup.pkl
+*_old.pkl
+*_experiment.pkl
+checkpoint_*.pkl
+model_*.joblib
+
+# MLflow tracking
+mlruns/
+mlflow_tracking/
+
+# ===========================
+# Streamlit Files
+# ===========================
+.streamlit/
+streamlit_cache/
+
+# ===========================
+# Logs and Debugging
+# ===========================
+*.log
+logs/
+debug/
+.debug/
+*.debug
+error.log
+debug.log
+streamlit.log
+
+# ===========================
+# Operating System Files
+# ===========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================
+# IDE and Editor Files
+# ===========================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===========================
+# Testing and Coverage
+# ===========================
+.coverage
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+htmlcov/
+.cache
+nosetests.xml
+test_output/
+
+# ===========================
+# Documentation
+# ===========================
+# Keep main documentation
+!README.md
+!FINAL_PROJECT_RESULTS.md
+!MEDICAL_IMPROVEMENT_REPORT.md
+
+# Ignore generated docs
+docs/_build/
+docs/build/
+site/
+.mkdocs/
+
+# ===========================
+# Package Management
+# ===========================
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===========================
+# Scientific Computing
+# ===========================
+# Matplotlib
+*.png
+*.jpg
+*.jpeg
+*.pdf
+# Keep important plots (uncomment specific ones if needed)
+# !results_plot.png
+# !model_performance.png
+
+# NumPy
+*.npy
+*.npz
+
+# HDF5
+*.h5
+*.hdf5
+
+# ===========================
+# Backup and Temporary Files
+# ===========================
+*.bak
+*.backup
+*.swp
+*.tmp
+*~
+\#*\#
+.#*
+*_backup
+*_old
+*.orig
+
+# ===========================
+# Security and Sensitive Files
+# ===========================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.crt
+credentials.json
+secrets.json
+config_local.py
+settings_local.py
+
+# ===========================
+# Cloud and Deployment
+# ===========================
+# AWS
+.aws/
+
+# Heroku
+.heroku/
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# ===========================
+# Medical Data Privacy
+# ===========================
+# HIPAA compliance - no real patient data
+patient_data/
+clinical_records/
+*_patient.csv
+*_clinical.csv
+phi_*.csv
+identifiable_*.csv
+
+# ===========================
+# Large Files and Assets
+# ===========================
+# Audio/Video (if any EEG recordings)
+*.wav
+*.mp4
+*.avi
+*.mov
+
+# Large datasets (uncomment if needed)
+# *.csv
+# *.xlsx
+# *.json
+
+# Compressed files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
+
+# ===========================
+# Project Specific
+# ===========================
+# Temporary analysis files
+analysis_temp/
+scratch/
+sandbox/
+experiments/
+prototypes/
+
+# Old versions
+v1/
+v2/
+old/
+archive/
+deprecated/
+
+# Output directories
+output/
+results/temp/
+figures/temp/
+
+# ===========================
+# Keep Important Files
+# ===========================
+# Explicitly keep these files even if they match patterns above
+!requirements.txt
+!launch_app.py
+!run_app.bat
+!streamlit_app.py
+!validate.py
+!test_app.py
